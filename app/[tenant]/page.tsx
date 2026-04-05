@@ -23,28 +23,7 @@ export default function TenantLanding({ params }: { params: Promise<{ tenant: st
 
   return (
     <div style={{ color: 'white', minHeight: '100vh', position: 'relative', overflow: 'hidden', fontFamily: 'Inter, system-ui, sans-serif' }}>
-      {/* Navbar */}
-      <nav style={{ 
-        position: 'fixed', top: 0, left: 0, right: 0, zIndex: 100, 
-        padding: '24px 48px', display: 'flex', justifyContent: 'space-between', alignItems: 'center',
-        backdropFilter: 'blur(20px)', borderBottom: '1px solid rgba(255,255,255,0.05)',
-        background: 'rgba(2, 6, 23, 0.3)'
-      }}>
-        <div style={{ fontSize: '1.5rem', fontWeight: 900, letterSpacing: '-0.04em', display: 'flex', alignItems: 'center', gap: '12px' }}>
-          <div style={{ width: '36px', height: '36px', borderRadius: '10px', background: 'var(--primary)', display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: '0 0 20px rgba(var(--primary-rgb), 0.3)' }}>
-            <Sparkles size={20} />
-          </div>
-          {storeTenant?.name || 'Bimbel Luma'}
-        </div>
-        <div style={{ display: 'flex', gap: '40px', alignItems: 'center', fontSize: '14px', fontWeight: 600 }}>
-          <Link href={`/${tenantSlug}/courses`} style={{ opacity: 0.5, transition: 'opacity 0.2s' }}>Program</Link>
-          <Link href={`/${tenantSlug}/tutors`} style={{ opacity: 0.5, transition: 'opacity 0.2s' }}>Tentor</Link>
-          <Link href={`/${tenantSlug}/pricing`} style={{ opacity: 0.5, transition: 'opacity 0.2s' }}>Biaya</Link>
-          <Link href={`/${tenantSlug}/courses`}>
-            <button className="btn-premium" style={{ padding: '12px 28px', fontSize: '13px' }}>Mulai Belajar</button>
-          </Link>
-        </div>
-      </nav>
+      {/* Navbar was here, now in layout */}
 
       {/* Hero Section */}
       <section style={{ padding: '220px 48px 140px', textAlign: 'center', position: 'relative' }}>

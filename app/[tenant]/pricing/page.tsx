@@ -106,15 +106,13 @@ export default function PricingPage({ params }: { params: Promise<{ tenant: stri
               Lanjut ke Checkout <ArrowRight size={18} />
             </button>
             
-            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px', opacity: 0.5, fontSize: '12px' }}>
+            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px', opacity: 0.5, fontSize: '12px', marginTop: '24px' }}>
               <ShieldCheck size={14} />
               <span>Pembayaran Aman & Terenkripsi</span>
             </div>
           </div>
         </div>
       </div>
-
-      <BottomNav tenant={tenantSlug} />
     </div>
   );
 }

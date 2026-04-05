@@ -1,6 +1,8 @@
 import React from 'react';
 import { Metadata } from 'next';
 import BrandProvider from '@/components/BrandProvider';
+import Navbar from '@/components/Navbar';
+import BottomNav from '@/components/BottomNav';
 import '../globals.css';
 
 interface Props {
@@ -26,9 +28,13 @@ export default async function TenantLayout({ children, params }: Props) {
       <div className="glow-blob" style={{ top: '10%', left: '10%' }} />
       <div className="glow-blob" style={{ bottom: '10%', right: '10%', opacity: 0.5 }} />
       
-      <main>
+      <Navbar />
+      
+      <main style={{ minHeight: '100vh', position: 'relative', zIndex: 1 }}>
         {children}
       </main>
+
+      <BottomNav tenant={tenantSlug} />
     </BrandProvider>
   );
 }

@@ -135,8 +135,6 @@ export default function CheckoutPage({ params }: { params: Promise<{ tenant: str
           </div>
         </div>
       </div>
-
-      <BottomNav tenant={tenantSlug} />
     </div>
   );
 }

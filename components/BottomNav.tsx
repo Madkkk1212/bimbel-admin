@@ -17,9 +17,9 @@ export default function BottomNav({ tenant: propTenant }: Props) {
 
   const navItems = [
     { label: 'Home', icon: <Home size={20} />, href: `/${tenant}` },
-    { label: 'Kelas', icon: <LayoutGrid size={20} />, href: `/${tenant}/class` },
-    { label: 'Pelajaran', icon: <Book size={20} />, href: `/${tenant}/courses` },
-    { label: 'Paket', icon: <Briefcase size={20} />, href: `/${tenant}/pricing` },
+    { label: 'Program', icon: <LayoutGrid size={20} />, href: `/${tenant}/courses` },
+    { label: 'Kurikulum', icon: <Book size={20} />, href: `/${tenant}/curriculum` },
+    { label: 'Mentor', icon: <Briefcase size={20} />, href: `/${tenant}/tutors` },
     { label: 'Checkout', icon: <ShoppingCart size={20} />, href: `/${tenant}/checkout` },
   ];
 
